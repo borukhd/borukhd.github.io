@@ -1,9 +1,8 @@
 ---
 layout: page
 title: Angebot
-permalink: /offer/
+permalink: /offer
 ---
-
 ## Studiendesign und Projektoordination
 a 
 ## Interpretation von Daten
