@@ -2,7 +2,5 @@ theme: minima
 title: Society & Science
 author: David Borukhson
 future: true
-show_excerpts: false
-fonts: 
- primary: Courier New
- secondary: Ubuntu
+show_excerpts: true
+font: Courier New
