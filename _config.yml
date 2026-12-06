@@ -4,5 +4,5 @@ author: David Borukhson
 future: true
 show_excerpts: false
 fonts: 
- primary: Roboto Slab
- secondary: Helvetica
+ primary: Courier New
+ secondary: Ubuntu
