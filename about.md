@@ -4,8 +4,8 @@ title: About
 permalink: /about/
 ---
 
-This is my private website. You can find my professional website here: [KIT](https://im.win.kit.edu/team_3778.php)
+Studium Informatik (M. Sc.) und Philosophie (M. A.) in Freiburg im Breisgau. Studienaufenthalte in Leuven (Belgien), Basel und Bern (Schweiz). Wissenschaftlicher Mitarbeiter am [KIT](https://im.win.kit.edu/team_3778.php) Karlsruhe: Ich erforsche, wie digitale Informationswelten mit individuellen Überzeugungen wechselwirken. 
 
-MSc Computer Science, MA Philosophy (University of Freiburg, Germany)
+Am Herzen liegen mir Klarheit, soziale Gerechtigkeit und demokratische Beteiligung. 
 
-Contact: david.borukhson[at]proton.me
+Kontakt: david.borukhson[at]proton.me
