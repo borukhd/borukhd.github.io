@@ -1,13 +1,14 @@
 ---
 layout: page
 title: Angebot
+permalink: /offer/
 ---
 
-##Studiendesign und Projektoordination
+## Studiendesign und Projektoordination
 a 
-##Interpretation von Daten
+## Interpretation von Daten
 b
-##Atrikel und Berichte
+## Atrikel und Berichte
 c
-##Arbeitsweise
+## Arbeitsweise
 d
