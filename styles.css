@@ -10,6 +10,7 @@ p {
   float:center;
   letter-spacing: 2px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    src: url('segoeui.woff');
 font-weight: 500;
   line-height: 1.15;
     color: rgb(12, 137, 12);
@@ -53,7 +54,7 @@ p:hover, h1:hover, li:hover{
 html {
   float: center;
   max-width: 700px;
-  width: 99vw;
+  width: 100vw;
   margin: auto;
 }
 .header {
