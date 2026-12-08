@@ -6,6 +6,19 @@
 p {  
     color: black;
 }
+.top {  
+  float:center;
+  letter-spacing: 2px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+font-weight: 500;
+  line-height: 1.15;
+    color: rgb(12, 137, 12);
+    font-size: 30px;
+  text-align: center;
+  width: 350px;
+  margin: auto;
+}
+
 h1 {  
     color: black;
     font-size: 30px;
@@ -31,62 +44,67 @@ li:first-child  {
     text-decoration-line: none;
 }
 a:hover{ 
-    color: red;
+    color:  rgb(12, 137, 12);
     text-decoration: underline; 
 }
 p:hover, h1:hover, li:hover{ 
     color: rgb(3, 46, 116);
 }
 html {
-  max-width: 600px;
+  float: center;
+  max-width: 700px;
+  width: 99vw;
   margin: auto;
 }
 .header {
-  padding: 20px 10px;
+  float: center;
+  padding: 40px 0px 20px;
 }
 .header a {
   float: center;
   text-align: center;
-  padding: 12px;
+  padding: 0px 4vw;
   text-decoration: none;
-overflow: hidden;
 }
 .header-center {
 text-align: center;
-  float: center;
 }
-@media screen and (max-width: 550px) {
+@media screen and (max-width: 520px) {
   .header a {
-    float: none;
+    float: center;
     display: block;
     text-align: center;
     padding: 5px 5px;
   }
   .header-center {
     float: none;
+overflow: hidden;
   }
 }
 body {
+  float: center;
   background-color: rgb(239, 243, 245);
+overflow-x: hidden;
 }
 
 .main {
-  position:relative;
-  max-width: 650px;
+  float: none;
+  position:absolute;
+  max-width: 700px;
   min-height: 60px;
-  margin: auto;
-  padding-top:0px;
-  float: center;
+  padding-top:15px;
 }
 
 .main:before {
   float: center;
   content:'';
   position: absolute;
-  width: 650px;
+  width: 800px;
   z-index: -1;
   background-color: rgb(251, 253, 253);
-  left:-25px;
+  top:-10px;
+  left:-50px;
   height: 100vh;
   top:-10px;
+  margin: auto;
 }
