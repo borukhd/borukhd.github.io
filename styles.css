@@ -6,11 +6,10 @@
 p {  
     color: black;
 }
-.top {  
+div.top {  
   float:center;
   letter-spacing: 2px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    src: url('segoeui.woff');
 font-weight: 500;
   line-height: 1.15;
     color: rgb(12, 137, 12);
