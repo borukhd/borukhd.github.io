@@ -88,23 +88,19 @@ overflow-x: hidden;
 }
 
 .main {
-  float: none;
   position:absolute;
   max-width: 700px;
-  min-height: 60px;
+  min-height: 100vh;
   padding-top:15px;
 }
 
 .main:before {
-  float: center;
   content:'';
   position: absolute;
   width: 800px;
   z-index: -1;
   background-color: rgb(251, 253, 253);
-  top:-10px;
   left:-50px;
-  height: 100vh;
+  height: stretch;
   top:-10px;
-  margin: auto;
 }
