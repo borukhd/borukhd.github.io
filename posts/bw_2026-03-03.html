@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<link rel="stylesheet" href="../styles.css">
+<div class="main">
+<div class="top">
+  GeWi!</div><div class="top">Forschung + Beratung in Social Data Science
+</div>
+
+<div class="header">
+    <a href="../index.html">Gesellschaft und Wissenschaft</a>
+    <a href="../offer.html">Angebot</a>
+    <a href="../about.html">Über mich</a>
+    <a class="active" href="../blog.html">Blog</a>
+
+</div>
+
+<div class="top">
+<title>GeWi! | Blog</title>
+</div>
+<div class="container">
+<body>
+<h1>
+  Sprachliche Analyse der Landtagsreden in Baden-Württemberg 
+</h1>
+<p>
+Hier einige Auswertungen auf Basis der öffentlich zugänglichen Datenbank von StateParl. Gezeigt sind Anteile der Redebeiträge in Baden-Württembergs Landtag an der Gesamtzahl der Redebeiträge mit:
+bestimmten Stichworten,
+emotional oder sachlich geprägter Sprache,
+bestimmten Stimmungen. </p>
+<h2>Stichworte in Landtagsreden</h2><p>
+<img src="../assets/2026-03-03/output.png" alt="" title="Relative Häufigkeit der Worte &#39;Bildung&#39;, &#39;Schule&#39;, &#39;Kita&#39; in den Reden der Parteien.">
+<img src="../assets/2026-03-03/gott.png" alt="" title="Relative Häufigkeit des Wortes &#39;Gott&#39; in den Reden der Parteien.">
+<img src="../assets/2026-03-03/de.png" alt="" title="Relative Häufigkeit des Wortes &#39;Deutschland&#39; in den Reden der Parteien.">
+<img src="../assets/2026-03-03/eu.png" alt="" title="Relative Häufigkeit des Wortes &#39;EU&#39; in den Reden der Parteien.">
+Emotionale Sprache in Landtagsreden
+<img src="../assets/2026-03-03/e.png" alt="" title="Relative Häufigkeit der Verwendung von eher emotionaler Sprache in Reden der Parteien.">
+<img src="../assets/2026-03-03/n.png" alt="" title="Relative Häufigkeit der Verwendung von sachlicher, eher nicht-emotionaler Sprache in Reden der Parteien.">
+</p><h2>Stimmungen in Landtagsreden</h2> <p>
+<img src="../assets/2026-03-03/grn.png" alt="" title="Relative Häufigkeit von Stimmungen in Reden der Grünen/Bündnis90.">
+<img src="../assets/2026-03-03/cdu.png" alt="" title="Relative Häufigkeit von Stimmungen in Reden der CDU.">
+<img src="../assets/2026-03-03/spd.png" alt="" title="Relative Häufigkeit von Stimmungen in Reden der SPD.">
+<img src="../assets/2026-03-03/fdp.png" alt="" title="Relative Häufigkeit von Stimmungen in Reden der FDP.">
+<img src="../assets/2026-03-03/afd.png" alt="" title="Relative Häufigkeit von Stimmungen in Reden der AfD.">
+<h2>Methodik</h2></p>
+<p>Es wurde das Open-Source-Klassifikationsmodell Emotion RoBERTa German6 V7. Es unterscheidet die fünf psychologischen Grundemotionen und &quot;keine Emotion davon&quot; in deutschen Textstücken. Jeder Sprechakt im Datensatz wurde mit dem Modell einer Emotion (bzw. &quot;keine Emotion&quot;) zugeordnet und mit einem Confidence-Wert zwischen 0 und 1 versehen. Diesen Confidence-Wert interpretiere ich als Heuristik für die Stärke der detektierten Emotion. Wenn zwischen &quot;emotional&quot; und &quot;nicht emotional&quot; unterschieden wird, heißt &quot;emotional&quot;, dass das Modell dem entsprechenden Sprechakt nicht &quot;keine Emotion&quot; zugewiesen hat, sondern eine beliebige der fünf Grundemotionen.</p>
+</body>
+<p>
+(03.03.2026)
+</p>
+</div>
+</div>
+
+</html>

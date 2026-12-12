@@ -5,9 +5,13 @@
 }
 p {  
     color: black;
+
 }
 div.top {  
-  float:center;
+  float: center;
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
   letter-spacing: 2px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 font-weight: 500;
@@ -16,18 +20,20 @@ font-weight: 500;
     font-size: 30px;
   text-align: center;
   width: 350px;
-  margin: auto;
 }
 
+table {  
+    table-layout: fixed;
+  width : 750px;
+}
+td {
+  text-align: center;
+}
 h1 {  
     color: black;
     font-size: 30px;
 }
-a {
-    text-decoration-line: none;
-    color: black;
-}
-h1, li, p, a {
+h1, h2, li, p, a {
     font-family: "Ubuntu Mono", "Courier New", monospace;
   line-height: 1.05;
 }
@@ -37,71 +43,102 @@ li  {
 li:first-child  {
     margin-top: -10px;
 }
-.active {
-    font-weight: bold;
-}
-.active:hover {
-    text-decoration-line: none;
-}
 a:hover{ 
     color:  rgb(12, 137, 12);
     text-decoration: underline; 
+    text-decoration-color:rgb(35, 202, 35);
 }
 p:hover, h1:hover, li:hover{ 
     color: rgb(3, 46, 116);
+
 }
 html {
-  float: center;
   max-width: 700px;
   width: 100vw;
   margin: auto;
+  overflow-x: hidden;
+  overflow-y:scroll;
 }
 .header {
-  float: center;
+  margin: auto;
+  display: flex;
   padding: 40px 0px 20px;
+  max-width: 700px;
+  justify-content: space-between;
+  overflow: hidden;
 }
 .header a {
-  float: center;
-  text-align: center;
-  padding: 0px 15px;
-  text-decoration: none;
+  text-decoration: underline; 
+  text-decoration-color:rgb(35, 202, 35);
+  text-decoration: none; 
 }
-.header-center {
-text-align: center;
-}
-@media screen and (max-width: 520px) {
+@media screen and (max-width: 500px) {
+  .header {
+    flex-direction:  column ;
+
+  }
   .header a {
     float: center;
-    display: block;
     text-align: center;
     padding: 5px 5px;
-  }
-  .header-center {
-    float: none;
-overflow: hidden;
   }
 }
 body {
   float: center;
   background-color: rgb(239, 243, 245);
-overflow-x: hidden;
 }
+.container {
+  text-align: left;
+  left: 0;
+  right: 0;
+ }
 
 .main {
-  position:absolute;
+  position:relative;
   max-width: 700px;
-  height: auto;
-  min-height: 100vh;
+  height: stretch;
   padding-top:15px;
 }
 
 .main:before {
-  content:'';
-  position: absolute;
+  position: fixed;
+  transform: translate(calc(50vw - 50%));  
   width: 800px;
+  height: 200vh; 
+  content:'';
   z-index: -1;
   background-color: rgb(251, 253, 253);
-  left:-50px;
-  height: stretch;
   top:-10px;
+  left: -0px;
+}
+
+.fixed {
+  margin-left: auto;
+  margin-right: auto;
+}
+a {
+    color: black;
+    text-decoration: none; 
+}
+.header a.active {
+    font-weight: bold;
+    text-decoration: none; 
+}
+.active:hover {
+    text-decoration: none; 
+}
+ footer {
+            width: 100%;
+            bottom: 0;
+            position: fixed;
+        }
+img {
+            width: 100%;
+
+}
+.l{
+  text-align: right;
+}
+.segoe{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
