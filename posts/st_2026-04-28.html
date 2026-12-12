@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<link rel="stylesheet" href="../styles.css">
+<div class="main">
+<div class="top">
+  GeWi!</div><div class="top">Forschung + Beratung in Social Data Science
+</div>
+
+<div class="header">
+    <a href="../index.html">Gesellschaft und Wissenschaft</a>
+    <a href="../offer.html">Angebot</a>
+    <a href="../about.html">Über mich</a>
+    <a class="active" href="../blog.html">Blog</a>
+
+</div>
+
+<div class="top">
+<title>GeWi! | Blog</title>
+</div>
+<div class="container">
+<body>
+<h1>
+  Sprachliche Analyse der Landtagsreden in Sachsen-Anhalt
+</h1>
+<p>
+Worüber reden die Abgeordneten der Parteien? Hier einige Auswertungen auf Basis der öffentlich zugänglichen Datenbank von StateParl. Gezeigt sind Anteile der Redebeiträge im Landtag von Sachsen-Anhalt an der Gesamtzahl der Redebeiträge mit:
+bestimmten Stichworten,
+emotional geprägter Sprache,
+Wut, Sorge oder Freude. </p>
+<h2> Stichworte in Landtagsreden </h2><p>
+Die Parteien sprechen verschieden oft über Gott:
+<img src="../assets/2026-04-28/gott.png" alt="" title="Relative Häufigkeit des Wortes &#39;Gott&#39; in den Reden der Parteien.">
+Die Abgeordneten sagen verschieden oft &quot;Deutschland&quot;.
+<img src="../assets/2026-04-28/deutschland.png" alt="" title="Relative Häufigkeit des Wortes &#39;Deutschland&#39; in den Reden der Parteien.">
+Die Unterschiede sind hier größer als im Landtag von Baden-Württemberg oder im Landtag von Rheinland-Pfalz.
+Bezüglich der EU sind die Unterschiede zwischen den Parteien geringer geworden.
+<img src="../assets/2026-04-28/europa.png" alt="" title="Relative Häufigkeit des Wortes &#39;EU&#39; in den Reden der Parteien.">
+Über Schule und Kita sprach die AfD in der letzten Legislaturperiode viel - in der aktuellen Legislaturperiode spricht darüber vor allem die Linke.
+<img src="../assets/2026-04-28/kita.png" alt="" title="Relative Häufigkeit der Worte &#39;Kindergarten&#39;, &#39;Kita&#39;, &#39;Schule&#39; in den Reden der Parteien.">
+Ähnlich verhält es sich bei der Rente.
+<img src="../assets/2026-04-28/rente.png" alt="" title="Relative Häufigkeit des Wortes &#39;Rente&#39; in den Reden der Parteien.">
+</p><h2>Emotionale Sprache in Landtagsreden</h2> <p>
+Wie emotional äußern sich die Parteien in ihren Reden?
+<img src="../assets/2026-04-28/any.png" alt="" title="Relative Häufigkeit der Verwendung von eher emotionaler Sprache in Reden der Parteien.">
+Höhere Werte heißen in dieser Grafik: Der Anteil emotionaler Sprache überwiegt; geringe heißen: Der Anteil sachlicher Sprache überwiegt.
+Oppositionsparteien treten stets emotionaler auf als Regierungsparteien. Betrachtet man Emotionalität in Reden als Maß für die Ablehnung der Regierung, so sind die Parteien danach klar sortiert.</p>
+<h2>Stimmungen in Landtagsreden</h2><p>
+<img src="../assets/2026-04-28/lin.png" alt="" title="Relative Häufigkeit von Stimmungen in Reden der Linken.">
+<img src="../assets/2026-04-28/gruene.png" alt="" title="Relative Häufigkeit von Stimmungen in Reden der Grünen/Bündnis90.">
+<img src="../assets/2026-04-28/cdu.png" alt="" title="Relative Häufigkeit von Stimmungen in Reden der CDU.">
+<img src="../assets/2026-04-28/spd.png" alt="" title="Relative Häufigkeit von Stimmungen in Reden der SPD.">
+<img src="../assets/2026-04-28/fdp.png" alt="" title="Relative Häufigkeit von Stimmungen in Reden der FDP.">
+<img src="../assets/2026-04-28/afd.png" alt="" title="Relative Häufigkeit von Stimmungen in Reden der AfD.">
+Man sieht in diesen Grafiken ein Alleinstellungsmerkmal der AfD, das sie von der zweiten, fast ebenso emotionalen Oppositionspartei, der Linken, abgrenzt: Nicht nur der Anteil von Angst/Sorge ist bei ihr höher als der Anteil neutraler Redebeiträge. Auch der Anteil von Wut ist höher als der Anteil neutraler Redebeiträge.
+</p><h2>Methodik</h2><p>
+Es wurde das Open-Source-Klassifikationsmodell Emotion RoBERTa German6 V7. Es unterscheidet die fünf psychologischen Grundemotionen und &quot;keine Emotion davon&quot; in deutschen Textstücken. Jeder Sprechakt im Datensatz wurde mit dem Modell einer Emotion (bzw. &quot;keine Emotion&quot;) zugeordnet und mit einem Confidence-Wert zwischen 0 und 1 versehen. Diesen Confidence-Wert interpretiere ich als Heuristik für die Stärke der detektierten Emotion. Wenn zwischen &quot;emotional&quot; und &quot;nicht emotional&quot; unterschieden wird, heißt &quot;emotional&quot;, dass das Modell dem entsprechenden Sprechakt nicht &quot;keine Emotion&quot; zugewiesen hat, sondern eine beliebige der fünf Grundemotionen.</p>
+
+</body>
+<p><p>
+(03.03.2026)
+</p></p>
+</div>
+</div>
+
+</html>
