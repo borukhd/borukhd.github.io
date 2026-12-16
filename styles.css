@@ -142,3 +142,10 @@ img {
 .segoe{
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
+footer {
+  text-align: center;
+  background-color: white;
+  overflow: hidden;
+  margin: auto;
+}
