@@ -7,9 +7,25 @@ p {
     color: black;
 
 }
+
+h1, h2, li, p, 
+.header a, .body a  {
+    font-family: "Ubuntu Mono", "Courier New", monospace;
+  line-height: 1.05;
+}
+a:hover{ 
+    color:  rgb(12, 137, 12);
+    text-decoration: underline; 
+    text-decoration-color:rgb(35, 202, 35);
+}
+div.top a:hover{
+  text-decoration: none;
+  color: rgb(12, 137, 12);
+}
+
 div.top {  
+  display: flex;
   float: center;
-  position: relative;
   margin-left: auto;
   margin-right: auto;
   letter-spacing: 2px;
@@ -19,9 +35,9 @@ font-weight: 500;
     color: rgb(12, 137, 12);
     font-size: 30px;
   text-align: center;
-  width: 350px;
+  max-width: 350px;
+  overflow: hidden;
 }
-
 table {  
     table-layout: fixed;
   width : 750px;
@@ -33,21 +49,13 @@ h1 {
     color: black;
     font-size: 30px;
 }
-h1, h2, li, p, a {
-    font-family: "Ubuntu Mono", "Courier New", monospace;
-  line-height: 1.05;
-}
 li  {
       margin: 7px 0;
 }
 li:first-child  {
     margin-top: -10px;
 }
-a:hover{ 
-    color:  rgb(12, 137, 12);
-    text-decoration: underline; 
-    text-decoration-color:rgb(35, 202, 35);
-}
+
 p:hover, h1:hover, li:hover{ 
     color: rgb(3, 46, 116);
 
@@ -144,8 +152,10 @@ img {
 }
 
 footer {
+  float: center;
   text-align: center;
   background-color: white;
   overflow: hidden;
   margin: auto;
+  max-width: stretch;
 }
